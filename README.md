@@ -12,10 +12,10 @@ punchiness close behind, in the battery's own smug voice.
 ## Output
 
 ```text
-Twelve percent is what you tip a waiter you're mad at. I took the hint.
+I quit at twelve because twelve is the tip you leave when the service was terrible. I am the service.
 ```
 
-71 characters. Twelve percent is not zero, it is a signal -
+101 characters. Twelve percent is not zero, it is a signal -
 the tip you leave when you are mad at the waiter - and the
 battery takes the hint and leaves.
 
