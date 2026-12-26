@@ -13,6 +13,9 @@
 // (67/75, then 69/75 over compressed variants and the runner-up
 // families), top in 6 of 6 shuffled scorings, beating the
 // anchor set every time, and 8/8 paste-verbatim pairwise.
+// Provenance update 26/12: the person approved this exact
+// line for the blind slot in the bounty side chat at 19:05
+// +07, so the entry text stands unchanged at 71 characters.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
